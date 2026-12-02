@@ -19,6 +19,7 @@ _extra_paths=(
   "$HOME/.opencode/bin"
   "$HOME/.jaredbs"
   "$HOME/.local/share/zigup"
+  "$HOME/.local/share/odin"
   "$HOME/.local/share/nvim/lsp_servers"
   "$HOME/.local/share/nvim/mason/bin"
   "$HOME/Games/OpenMW"
